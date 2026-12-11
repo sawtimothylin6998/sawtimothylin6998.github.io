@@ -1,6 +1,6 @@
 # Saw Timothy Lin
 
-<img src="111.jpg" alt="Saw Timothy Lin" width="19%"
+<img src="Saw_Timothy_Lin_Photo.jpg" alt="Saw Timothy Lin" width="19%"
      style="float: right; margin: 0 0 15px 25px;" />
 
 **Information Technology Student · IT Support · Networking · Web Development**
