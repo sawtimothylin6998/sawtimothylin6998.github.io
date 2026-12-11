@@ -1,14 +1,17 @@
 # Saw Timothy Lin
 
-<img src="Saw_Timothy_Lin_Photo.jpg" alt="Saw Timothy Lin" align="right" width="19%" />
+<img src="111.jpg" alt="Saw Timothy Lin" width="19%"
+     style="float: right; margin: 0 0 15px 25px;" />
 
-**Information Technology Student | IT Support | Networking | Web Development**
+**Information Technology Student · IT Support · Networking · Web Development**
 
 - **Location:** Chiang Mai, Thailand
 - **Phone:** (+66) 65 447 6375
 - **Email:** [sawtimothylin.rl@gmail.com](mailto:sawtimothylin.rl@gmail.com)
 - **LinkedIn:** [Saw Timothy Lin](https://www.linkedin.com/in/saw-timothy-lin-7775b02b8)
 - **GitHub:** [sawtimothylin6998](https://github.com/sawtimothylin6998)
+
+<div style="clear: both;"></div>
 
 ---
 
